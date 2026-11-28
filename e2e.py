@@ -1,0 +1,4 @@
+from src.workflow_code import workflow_triagem_decisions, workflow_implementation_decisions
+
+#workflow_triagem_decisions()
+workflow_implementation_decisions()
